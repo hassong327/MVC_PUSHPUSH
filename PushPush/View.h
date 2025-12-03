@@ -186,12 +186,24 @@ public:
 				gotoxy((MAP_X1 + col ) * 2, MAP_Y1 + row );
 				switch (oneblock)
 				{
-				case 0: puts("  ");
-				case 1: puts("¢Ë");
-				case 2: puts("  ");
-				case 3: puts("¡Û");
-				case 4: puts("¢½");
-				case 5: puts("¢¾");
+				case 0:
+					puts("  ");
+					break;
+				case 1:
+					puts("¢Ë");
+					break;
+				case 2:
+					puts("  ");
+					break;
+				case 3:
+					puts("¡Û");
+					break;
+				case 4:
+					puts("¢½");
+					break;
+				case 5:
+					puts("¢¾");
+					break;
 				}
 			}
 		}
